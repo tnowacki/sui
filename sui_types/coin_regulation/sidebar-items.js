@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["COIN_REGULATION_MODULE_NAME"],"enum":["UnfreezeLock"],"fn":["coin_type_name","get_coin_type_state","get_latest_coin_type_state","has_coin_type_state","has_latest_coin_type_state","is_address_frozen","is_latest_address_frozen"],"struct":["CoinTypeKey","CoinTypeState","FrozenAddressKey","FrozenAddressState"],"type":["FreezeListField"]};
